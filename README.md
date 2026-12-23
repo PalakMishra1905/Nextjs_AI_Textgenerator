@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Text Generator – Next.js
 
-## Getting Started
+An AI-powered text generation application built using **Next.js, React, and Google Gemini API**. The application allows users to enter prompts and receive AI-generated responses through an interactive interface.
 
-First, run the development server:
+## 🚀 Features
+
+- **AI Text Generation:** Generate responses using Google's Gemini 2.5 Flash model.
+- **Interactive Interface:** Enter prompts and submit them through a simple chat-style interface.
+- **Markdown Rendering:** Display AI-generated responses with Markdown formatting.
+- **Server Actions:** Handle AI API requests securely on the server side.
+- **Responsive Styling:** Styled using Tailwind CSS.
+
+## 🛠️ Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Google Gemini API
+- React Markdown
+- Tailwind CSS
+
+## 📁 Project Structure
+
+```text
+Nextjs_miniProject/
+│
+├── app/
+│   ├── actions/
+│   │   └── aiActions.ts
+│   ├── page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+│
+├── public/
+├── package.json
+├── next.config.ts
+└── tsconfig.json
+```
+
+## ⚙️ Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/PalakMishra1905/Nextjs_miniProject.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Nextjs_miniProject
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Configure environment variables**
+
+Create a `.env.local` file in the root directory and add your Google Gemini API key:
+
+```env
+GOOGLE_GEMINI_API_KEY=your_api_key_here
+```
+
+Get your API key from [Google AI Studio](https://aistudio.google.com/).
+
+**5. Start the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔄 How It Works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. The user enters a text prompt in the input field.
+2. The prompt is submitted to a Next.js Server Action.
+3. The server action communicates with the Google Gemini API.
+4. Gemini generates a response using the Gemini 2.5 Flash model.
+5. The generated response is displayed on the frontend using React Markdown.
 
-## Learn More
+## 🔐 Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+| Variable | Description |
+|---|---|
+| `GOOGLE_GEMINI_API_KEY` | Google Gemini API key used for AI text generation |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Note:** Never commit your `.env.local` file or expose your API key publicly.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📌 Future Improvements
 
-## Deploy on Vercel
+- Add conversation history.
+- Implement loading indicators.
+- Add error handling and input validation.
+- Support multiple AI models.
+- Improve the chat interface and user experience.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👩‍💻 Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Palak Mishra**
+
+[GitHub Profile](https://github.com/PalakMishra1905)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
